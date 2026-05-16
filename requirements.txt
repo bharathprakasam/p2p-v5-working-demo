@@ -1,0 +1,13 @@
+# ── Core ──────────────────────────────────────────────────────────────────────
+PyQt6>=6.6.0
+cryptography>=42.0.0
+
+# ── Icon font (Material Design Icons + Font Awesome 6) ────────────────────────
+qtawesome>=1.3.0
+
+# ── Discovery ─────────────────────────────────────────────────────────────────
+zeroconf>=0.115.0
+
+# ── Bluetooth (optional, but used if present) ─────────────────────────────────
+bleak>=0.21.0
+# PyBluez       # Windows / Linux only — for Classic Bluetooth RFCOMM data link
